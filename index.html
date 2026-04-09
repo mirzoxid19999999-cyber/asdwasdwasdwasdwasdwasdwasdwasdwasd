@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Space Login</title>
+    <!-- Tailwind CSS orqali styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Maxsus shrift qo'shish */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#fafafa] flex items-center justify-center min-h-screen">
+
+
+    <!-- Asosiy Card Container -->
+    <div class="bg-white rounded-[32px] shadow-[0_2px_20px_rgb(0,0,0,0.04)] border border-gray-100 p-8 sm:p-10 w-full max-w-[480px]">
+        
+        <!-- Yuqori qism (Header) -->
+        <div class="flex justify-between items-center mb-10">
+            <!-- Logo -->
+            <div class="text-[#0f172a] font-bold text-2xl flex items-center tracking-tight">
+                MARS
+                <span class="text-[#f27b53] font-black text-xs ml-[2px] mb-4">°</span>
+                <span class="text-[0.5rem] text-gray-500 font-normal absolute ml-1 mt-7">IT School</span>
+            </div>
+            
+            <!-- Offerta -->
+            <a href="#" class="text-[#f27b53] font-semibold text-[15px] flex items-center transition-opacity hover:opacity-80">
+                Offerta imzolash <i class="fa-solid fa-arrow-right-to-bracket ml-2"></i>
+            </a>
+        </div>
+
+        <!-- Sarlavha -->
+        <h1 class="text-[32px] font-bold text-[#0c163b] mb-6 leading-tight">Spacega xush kelibsiz</h1>
+
+        <!-- Tablar (Switch) -->
+        <div class="bg-gray-100 rounded-2xl flex p-1 mb-8">
+            <button class="flex-1 bg-white shadow-sm rounded-xl py-2.5 text-black font-medium text-[15px]">O'quvchiman</button>
+            <button class="flex-1 text-gray-500 font-medium text-[15px]">Ota-onaman</button>
+        </div>
+
+        <!-- Form qismi -->
+        <form id="loginForm" class="space-y-4">
+            
+            <!-- Input 1: Login -->
+            <div>
+                <input 
+                    id="loginInput" 
+                    type="text" 
+                    placeholder="Modme Id or Phone number" 
+                    class="w-full bg-[#f8f9fa] border border-gray-200 text-gray-800 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-[#f27b53] focus:border-transparent transition-all placeholder:text-gray-400"
+                >
+            </div>
+            
+            <!-- Input 2: Password -->
+            <div class="relative">
+                <input 
+                    id="passwordInput" 
+                    type="password" 
+                    placeholder="Password" 
+                    class="w-full bg-[#f8f9fa] border border-gray-200 text-gray-800 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-[#f27b53] focus:border-transparent transition-all placeholder:text-gray-400"
+                >
+                <!-- Ko'rish iconkasi -->
+                <button id="koz" type="button" class="absolute right-5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600">
+                    <i class="fa-solid fa-eye-slash text-lg"></i>
+                </button>
+            </div>
+
+            <!-- QR code link -->
+            <div class="text-center pt-2">
+                <a href="http://127.0.0.1:5502/index.html" class="text-gray-500 text-[15px] hover:text-gray-700 transition-colors">QR code orqali kirish</a>
+            </div>
+
+            <!-- Tasdiqlash tugmasi -->
+            <div class="pt-4 flex justify-end">
+                <button 
+                    id="submitBtn" 
+                    type="submit"
+                    class="bg-[#f09a80] hover:bg-[#eb8465] text-white font-semibold rounded-[14px] px-8 py-3.5 transition-colors shadow-sm"
+                >
+                    Подтвердить
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Xatolik xabari chiqarish uchun -->
+    <div id="errorMsg" class="hidden fixed top-6 right-6 bg-red-500 text-white px-6 py-4 rounded-xl shadow-lg font-medium transform transition-all"></div>
+
+    <!-- JS faylni ulash -->
+     <script src="student.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
